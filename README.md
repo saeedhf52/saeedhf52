@@ -7,26 +7,26 @@
 </p>
 
 <p align="center">
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/">
-    <img src="https://img.shields.io/badge/Interactive%20Resume-FA%20%7C%20EN%20%7C%20AR-0F766E?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Interactive Public Resume" />
+  <a href="https://saeedhf.ir/resume/">
+    <img src="./assets/btn-resume.svg" alt="Interactive Resume — FA, EN, AR" height="44" />
   </a>
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/fa.html">
-    <img src="https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-CV-111923?style=for-the-badge" alt="Persian Resume" />
+  &nbsp;
+  <a href="https://saeedhf.ir/resume/fa.html">
+    <img src="./assets/btn-fa.svg" alt="Persian CV (FA)" height="44" />
   </a>
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/en.html">
-    <img src="https://img.shields.io/badge/English-CV-111923?style=for-the-badge" alt="English Resume" />
+  &nbsp;
+  <a href="https://saeedhf.ir/resume/en.html">
+    <img src="./assets/btn-en.svg" alt="English CV (EN)" height="44" />
   </a>
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/ar.html">
-    <img src="https://img.shields.io/badge/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-CV-111923?style=for-the-badge" alt="Arabic Resume" />
+  &nbsp;
+  <a href="https://saeedhf.ir/resume/ar.html">
+    <img src="./assets/btn-ar.svg" alt="Arabic CV (AR)" height="44" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://saeedhf52.github.io/Personal-Site/">
-    <img src="https://img.shields.io/badge/Personal%20Site-Live-9A6B27?style=flat-square&logo=githubpages&logoColor=white" alt="Personal Site on GitHub Pages" />
-  </a>
-  <a href="https://saeedhf.ir">
-    <img src="https://img.shields.io/badge/Domain-saeedhf.ir-111923?style=flat-square&logo=google-chrome&logoColor=2DD4BF" alt="saeedhf.ir" />
+  <a href="https://saeedhf.ir/">
+    <img src="https://img.shields.io/badge/Personal%20Site-saeedhf.ir-9A6B27?style=flat-square&logo=google-chrome&logoColor=white" alt="Personal Site — saeedhf.ir" />
   </a>
   <a href="https://linkedin.com/in/saeed-hf-5534aa3a">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0F766E?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -96,7 +96,7 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/saeedhf52/Personal-Site">Personal-Site</a></h4>
       <p>Bilingual personal branding website (FA/EN) &amp; interactive trilingual public resume hub (FA/EN/AR) featuring adaptive dark/light theming, ATS-friendly markup, and A4 print-to-PDF stylesheets hosted on GitHub Pages.</p>
-      <p><code>React 19</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Tailwind v4</code> · <a href="https://saeedhf52.github.io/Personal-Site/resume/"><strong>View Resume ↗</strong></a></p>
+      <p><code>React 19</code> · <code>TypeScript</code> · <code>Vite</code> · <code>Tailwind v4</code> · <a href="https://saeedhf.ir/resume/"><strong>View Resume ↗</strong></a></p>
     </td>
   </tr>
 </table>
@@ -182,8 +182,8 @@ Long-term software engineering, architecture, and data delivery at **Bank Melli 
 
 <p align="center">
   <strong>Explore the complete public resume:</strong>
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/">Interactive Hub</a> ·
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/fa.html">فارسی</a> ·
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/en.html">English</a> ·
-  <a href="https://saeedhf52.github.io/Personal-Site/resume/ar.html">العربية</a>
+  <a href="https://saeedhf.ir/resume/">Interactive Hub</a> ·
+  <a href="https://saeedhf.ir/resume/fa.html">Persian (FA)</a> ·
+  <a href="https://saeedhf.ir/resume/en.html">English (EN)</a> ·
+  <a href="https://saeedhf.ir/resume/ar.html">Arabic (AR)</a>
 </p>
