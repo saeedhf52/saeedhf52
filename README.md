@@ -40,11 +40,21 @@
 
 ### Executive Summary
 
-Software development and data professional with **~25 years of IT research and hands-on engineering**, including long-term enterprise banking tenure at **Bank Melli Iran (Nov 2008 – Present)** and **20+ years teaching and mentoring** computer engineering, IT, and programming.
-
-- **Current Focus:** AI-enabled systems, Retrieval-Augmented Generation (RAG), semantic search, Model Context Protocol (MCP), decision-support analytics (DSS), and modern full-stack architecture.
-- **Academic Background:** M.Sc. in Information Technology (E-Commerce) — *Khajeh Nasir Toosi University of Technology, Tehran* (**GPA: 18.5 / 20**).
-- **Based in:** Mashhad, Khorasan Razavi, Iran · Open to architecture advisory, AI/data collaborations, and remote engineering leadership.
+<table>
+  <tr>
+    <td width="225" align="center" valign="middle">
+      <img src="./assets/portrait.jpg" alt="Saeed HamidianFar — Software Development Manager, AI &amp; Data Solutions, Senior Full-Stack" width="205" />
+    </td>
+    <td valign="top">
+      <p>Software development and data professional with <strong>~25 years of IT research and hands-on engineering</strong>, including long-term enterprise banking tenure at <strong>Bank Melli Iran (Nov 2008 – Present)</strong> and <strong>20+ years teaching and mentoring</strong> computer engineering, IT, and programming.</p>
+      <ul>
+        <li><strong>Current Focus:</strong> AI-enabled systems, Retrieval-Augmented Generation (RAG), semantic search, Model Context Protocol (MCP), decision-support analytics (DSS), and modern full-stack architecture.</li>
+        <li><strong>Academic Background:</strong> M.Sc. in Information Technology (E-Commerce) — <em>Khajeh Nasir Toosi University of Technology, Tehran</em> (<strong>GPA: 18.5 / 20</strong>).</li>
+        <li><strong>Based in:</strong> Mashhad, Khorasan Razavi, Iran · Open to architecture advisory, AI/data collaborations, and remote engineering leadership.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
