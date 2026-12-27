@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-label="Four Engineering Pillars">
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <g transform="translate(0, 0)">
+      <rect width="286" height="174" rx="14" fill="#FFFFFF" stroke="#101A24" stroke-opacity="0.11" stroke-width="1"/>
+      <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#9A6B27"/>
+      <text x="24" y="34" fill="#9A6B27" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">01</text>
+      <text x="24" y="66" fill="#101A24" font-size="17" font-weight="700">Leadership &amp; Architecture</text>
+      <text x="24" y="96" fill="#3E4E5E" font-size="13">Enterprise SDLC, workflow</text>
+      <text x="24" y="116" fill="#3E4E5E" font-size="13">automation &amp; maintainable design.</text>
+      <text x="24" y="150" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">Bank Melli · 2008–Present</text>
+    </g>
+
+    <g transform="translate(304, 0)">
+      <rect width="286" height="174" rx="14" fill="#FFFFFF" stroke="#101A24" stroke-opacity="0.11" stroke-width="1"/>
+      <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#0F766E"/>
+      <text x="24" y="34" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">02</text>
+      <text x="24" y="66" fill="#101A24" font-size="17" font-weight="700">AI, RAG &amp; Agents</text>
+      <text x="24" y="96" fill="#3E4E5E" font-size="13">Semantic search, local RAG,</text>
+      <text x="24" y="116" fill="#3E4E5E" font-size="13">MCP servers &amp; CDP automation.</text>
+      <text x="24" y="150" fill="#9A6B27" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">RAG · MCP · SQLite FTS5</text>
+    </g>
+
+    <g transform="translate(608, 0)">
+      <rect width="286" height="174" rx="14" fill="#FFFFFF" stroke="#101A24" stroke-opacity="0.11" stroke-width="1"/>
+      <rect x="0" y="0" width="286" height="3" rx="1.5" fill="#9A6B27"/>
+      <text x="24" y="34" fill="#9A6B27" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">03</text>
+      <text x="24" y="66" fill="#101A24" font-size="17" font-weight="700">Data Platforms &amp; DSS</text>
+      <text x="24" y="96" fill="#3E4E5E" font-size="13">Relational modeling, ETL pipelines</text>
+      <text x="24" y="116" fill="#3E4E5E" font-size="13">&amp; executive BI dashboards.</text>
+      <text x="24" y="150" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">SQL Server · Oracle · Power BI</text>
+    </g>
+
+    <g transform="translate(912, 0)">
+      <rect width="288" height="174" rx="14" fill="#FFFFFF" stroke="#101A24" stroke-opacity="0.11" stroke-width="1"/>
+      <rect x="0" y="0" width="288" height="3" rx="1.5" fill="#0F766E"/>
+      <text x="24" y="34" fill="#0F766E" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700">04</text>
+      <text x="24" y="66" fill="#101A24" font-size="17" font-weight="700">Full-Stack Engineering</text>
+      <text x="24" y="96" fill="#3E4E5E" font-size="13">Modern web &amp; enterprise apps,</text>
+      <text x="24" y="116" fill="#3E4E5E" font-size="13">bilingual RTL/LTR &amp; mentoring.</text>
+      <text x="24" y="150" fill="#9A6B27" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5">Python · C#/.NET · React/Next</text>
+    </g>
+  </g>
+</svg>
