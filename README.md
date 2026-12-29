@@ -82,9 +82,9 @@
       <p><code>Python</code> · <code>Chrome CDP</code> · <code>MCP</code> · <code>RTL / BiDi</code> · <a href="https://saeedhf52.github.io/Html2Pdf-PPTX-Portable/"><strong>Live Docs ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/saeedhf52/bale-portable-agent">bale-portable-agent</a></h4>
-      <p>Offline modular AI agent &amp; CDP browser automation platform (26+ actions) bridging isolated networks via an encrypted <code>SHA256-CTR + HMAC-SHA256</code> tunnel, signed dynamic skills, local SQLite FTS5/BM25 + Vector RAG, and MCP server.</p>
-      <p><code>Python</code> · <code>AI Agent</code> · <code>RAG</code> · <code>SQLite FTS5</code> · <code>MCP</code></p>
+      <h4><a href="https://github.com/saeedhf52/AutoFlow-Agent">AutoFlow-Agent</a></h4>
+      <p>Offline, portable zero-install AI web automation &amp; RPA platform for Windows (30+ Chrome/Edge CDP actions) featuring a recursive visual flow editor, live macro recorder, zero-dependency Excel/CSV batch RPA, human-in-the-loop CAPTCHA/OTP handling, local SQLite FTS5/BM25 RAG, MCP server, and <code>HMAC-SHA256</code> signed skills.</p>
+      <p><code>Python</code> · <code>Chrome CDP</code> · <code>RPA</code> · <code>SQLite FTS5</code> · <code>MCP</code></p>
     </td>
   </tr>
   <tr>
